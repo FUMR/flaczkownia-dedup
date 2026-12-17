@@ -1,24 +1,24 @@
-FROM        python:3.15.2-alpine@sha256:0f9552bb28711333da16915ec146f5e6bb44a7fdac9ced15dc17c2e0206346dd
+FROM        python:3.15.3-alpine@sha256:13776e2caf0d34b5e76aedb7cec8682d4912b694e2cfda15ec7391124c1d211b
 
-# renovate: datasource=repology depName=alpine_3_24/gcc versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/gcc versioning=loose
 ARG         GCC_VERSION="15.2.0-r5"
-# renovate: datasource=repology depName=alpine_3_24/libsndfile versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/libsndfile versioning=loose
 ARG         LIBSNDFILE_VERSION="1.2.2-r2"
-# renovate: datasource=repology depName=alpine_3_24/llvm22 versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/llvm22 versioning=loose
 ARG         LLVM_VERSION="22.1.3-r1"
-# renovate: datasource=repology depName=alpine_3_24/gstreamer versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/gstreamer versioning=loose
 ARG         GSTREAMER_VERSION="1.28.3-r0"
-# renovate: datasource=repology depName=alpine_3_24/git versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/git versioning=loose
 ARG         GIT_VERSION="2.54.1-r0"
-# renovate: datasource=repology depName=alpine_3_24/build-base versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/build-base versioning=loose
 ARG         BUILD_BASE_VERSION="0.5-r4"
-# renovate: datasource=repology depName=alpine_3_24/cairo-dev versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/cairo-dev versioning=loose
 ARG         CAIRO_VERSION="1.18.4-r1"
-# renovate: datasource=repology depName=alpine_3_24/cmake versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/cmake versioning=loose
 ARG         CMAKE_VERSION="4.2.3-r0"
-# renovate: datasource=repology depName=alpine_3_24/libffi-dev versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/libffi-dev versioning=loose
 ARG         LIBFFI_VERSION="3.8.2-r0"
-# renovate: datasource=repology depName=alpine_3_24/libretls-dev versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/libretls-dev versioning=loose
 ARG         LIBRETLS_VERSION="3.8.1-r0"
 
 ARG         TARGETPLATFORM
