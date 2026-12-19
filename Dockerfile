@@ -8,6 +8,10 @@ ARG         LIBSNDFILE_VERSION="1.2.2-r3"
 ARG         LLVM_VERSION="22.1.8-r1"
 # renovate: datasource=repology depName=alpine_3_25/gstreamer versioning=loose
 ARG         GSTREAMER_VERSION="1.28.9-r1"
+# renovate: datasource=repology depName=alpine_3_25/gst-plugins-base versioning=loose
+ARG         GST_PLUGINS_BASE_VERSION="1.28.9-r0"
+# renovate: datasource=repology depName=alpine_3_25/gst-plugins-good versioning=loose
+ARG         GST_PLUGINS_GOOD_VERSION="1.28.9-r0"
 # renovate: datasource=repology depName=alpine_3_25/git versioning=loose
 ARG         GIT_VERSION="2.56.1-r0"
 # renovate: datasource=repology depName=alpine_3_25/build-base versioning=loose
@@ -36,8 +40,8 @@ RUN         --mount=type=cache,sharing=locked,target=/root/.cache,id=home-cache-
               llvm22-static=${LLVM_VERSION} \
               llvm22-gtest=${LLVM_VERSION} \
               gstreamer=${GSTREAMER_VERSION} \
-              gst-plugins-base=${GSTREAMER_VERSION} \
-              gst-plugins-good=${GSTREAMER_VERSION} \
+              gst-plugins-base=${GST_PLUGINS_BASE_VERSION} \
+              gst-plugins-good=${GST_PLUGINS_GOOD_VERSION} \
             && \
             apk add --no-cache --virtual .build-deps \
               git=${GIT_VERSION} \
