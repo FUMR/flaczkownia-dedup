@@ -1,4 +1,4 @@
-mediafile==0.17.0
+mediafile==0.18.0
 sqlalchemy==2.1.10
 psycopg[binary]==3.3.10
 fastapi==0.165.2
