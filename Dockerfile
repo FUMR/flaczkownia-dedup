@@ -1,23 +1,27 @@
 FROM        python:3.15.3-alpine@sha256:13776e2caf0d34b5e76aedb7cec8682d4912b694e2cfda15ec7391124c1d211b
 
 # renovate: datasource=repology depName=alpine_3_25/gcc versioning=loose
-ARG         GCC_VERSION="15.2.0-r5"
+ARG         GCC_VERSION="15.2.0-r9"
 # renovate: datasource=repology depName=alpine_3_25/libsndfile versioning=loose
-ARG         LIBSNDFILE_VERSION="1.2.2-r2"
+ARG         LIBSNDFILE_VERSION="1.2.2-r3"
 # renovate: datasource=repology depName=alpine_3_25/llvm22 versioning=loose
-ARG         LLVM_VERSION="22.1.3-r1"
+ARG         LLVM_VERSION="22.1.8-r1"
 # renovate: datasource=repology depName=alpine_3_25/gstreamer versioning=loose
-ARG         GSTREAMER_VERSION="1.28.3-r0"
+ARG         GSTREAMER_VERSION="1.28.9-r1"
+# renovate: datasource=repology depName=alpine_3_25/gst-plugins-base versioning=loose
+ARG         GST_PLUGINS_BASE_VERSION="1.28.9-r0"
+# renovate: datasource=repology depName=alpine_3_25/gst-plugins-good versioning=loose
+ARG         GST_PLUGINS_GOOD_VERSION="1.28.9-r0"
 # renovate: datasource=repology depName=alpine_3_25/git versioning=loose
-ARG         GIT_VERSION="2.54.1-r0"
+ARG         GIT_VERSION="2.56.1-r0"
 # renovate: datasource=repology depName=alpine_3_25/build-base versioning=loose
 ARG         BUILD_BASE_VERSION="0.5-r4"
 # renovate: datasource=repology depName=alpine_3_25/cairo-dev versioning=loose
 ARG         CAIRO_VERSION="1.18.4-r1"
 # renovate: datasource=repology depName=alpine_3_25/cmake versioning=loose
-ARG         CMAKE_VERSION="4.2.3-r0"
+ARG         CMAKE_VERSION="4.3.4-r0"
 # renovate: datasource=repology depName=alpine_3_25/libffi-dev versioning=loose
-ARG         LIBFFI_VERSION="3.8.2-r0"
+ARG         LIBFFI_VERSION="3.8.3-r0"
 # renovate: datasource=repology depName=alpine_3_25/libretls-dev versioning=loose
 ARG         LIBRETLS_VERSION="3.8.1-r0"
 
@@ -36,8 +40,8 @@ RUN         --mount=type=cache,sharing=locked,target=/root/.cache,id=home-cache-
               llvm22-static=${LLVM_VERSION} \
               llvm22-gtest=${LLVM_VERSION} \
               gstreamer=${GSTREAMER_VERSION} \
-              gst-plugins-base=${GSTREAMER_VERSION} \
-              gst-plugins-good=${GSTREAMER_VERSION} \
+              gst-plugins-base=${GST_PLUGINS_BASE_VERSION} \
+              gst-plugins-good=${GST_PLUGINS_GOOD_VERSION} \
             && \
             apk add --no-cache --virtual .build-deps \
               git=${GIT_VERSION} \
