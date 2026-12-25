@@ -1,6 +1,6 @@
 mediafile==0.18.0
 sqlalchemy==2.1.10
-psycopg[binary]==3.3.10
+psycopg[binary]==3.3.11
 fastapi==0.168.4
 httpx==0.29.0
 pydantic==2.14.4
